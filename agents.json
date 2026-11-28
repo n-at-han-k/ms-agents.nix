@@ -653,6 +653,19 @@
     "upstream": "https://tmafe.com/char/1995CaddyWithVoice.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1995caddywithvoice/1995CaddyWithVoice-59fe0ba4.acs"
   },
+  "1password": {
+    "dir": "char",
+    "file": "1Password-acaff765.acs",
+    "image": "1Password-acaff765.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1password/1Password-acaff765.png",
+    "name": "1Password.acs",
+    "release": "1password",
+    "sha256": "feb73416dea5c466341376db211b2f6c52aff2855a84580e913efac8076680bc",
+    "size": 1239012,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/1Password.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1password/1Password-acaff765.acs"
+  },
   "1st-peedy": {
     "dir": "char",
     "file": "1st_Peedy-f7d8274d.acs",
@@ -3219,6 +3232,19 @@
     "thumbnail": true,
     "upstream": "https://tmafe.com/char/Acorn.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/acorn/Acorn-769b35b1.acs"
+  },
+  "act-imagine": {
+    "dir": "char",
+    "file": "Act_Imagine-75fa3103.acs",
+    "image": "Act_Imagine-75fa3103.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/act-imagine/Act_Imagine-75fa3103.png",
+    "name": "Act & Imagine.acs",
+    "release": "act-imagine",
+    "sha256": "7378489b97e1db8493b46fd162a4ec3a3d17fa7d2a8cbb9e345d4ef3fbb3ad94",
+    "size": 371659,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/Act%20%26%20Imagine.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/act-imagine/Act_Imagine-75fa3103.acs"
   },
   "activision": {
     "dir": "char",
