@@ -944,6 +944,19 @@
     "upstream": "https://tmafe.com/char/2023NerdBlocky%20Concept.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2023nerdblocky-concept/2023NerdBlocky_Concept-ac521fe9.acs"
   },
+  "2024-flower": {
+    "dir": "char",
+    "file": "2024_Flower-5c553b4a.acs",
+    "image": "2024_Flower-5c553b4a.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2024-flower/2024_Flower-5c553b4a.png",
+    "name": "2024 Flower.acs",
+    "release": "2024-flower",
+    "sha256": "c9adaa8b8744a705ff0e163732dafb5b7fe85af2e01e9bf2859a350882ea8015",
+    "size": 719242,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/2024%20Flower.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2024-flower/2024_Flower-5c553b4a.acs"
+  },
   "20247bravo": {
     "dir": "char",
     "file": "20247bravo-39588364.acs",
