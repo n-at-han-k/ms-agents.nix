@@ -40307,6 +40307,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/Drum.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/drum/Drum-2d9c5f56.acs"
   },
+  "drum-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Drum-2d9c5f56.acs",
+    "image": "Drum-2d9c5f56.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/drum-classic-ms-agents/Drum-2d9c5f56.png",
+    "name": "Drum.acs",
+    "release": "drum-classic-ms-agents",
+    "sha256": "5b356376aa4861addd8efb007e4f60a57dc325aab200141c83c6183b3dbdc8d4",
+    "size": 440329,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Drum.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/drum-classic-ms-agents/Drum-2d9c5f56.acs"
+  },
   "drummer-hoff": {
     "dir": "char",
     "file": "Drummer_Hoff-200917d5.acs",
