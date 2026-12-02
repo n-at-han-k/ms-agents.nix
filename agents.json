@@ -115330,6 +115330,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/Tom.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/tom/Tom-d4ac3d55.acs"
   },
+  "tom-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Tom-d4ac3d55.acs",
+    "image": "Tom-d4ac3d55.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/tom-classic-ms-agents/Tom-d4ac3d55.png",
+    "name": "Tom.acs",
+    "release": "tom-classic-ms-agents",
+    "sha256": "828295b088c2109f299aca35da40c50b960706ef8956ccb4e3556ce185bad9f3",
+    "size": 5183074,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Tom.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/tom-classic-ms-agents/Tom-d4ac3d55.acs"
+  },
   "tommy": {
     "dir": "classic-ms-agents",
     "file": "tommy-43c7aa4e.acs",
