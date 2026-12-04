@@ -17036,6 +17036,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/Brooke.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/brooke/Brooke-b24d6163.acs"
   },
+  "brooke-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Brooke-b24d6163.acs",
+    "image": "Brooke-b24d6163.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/brooke-classic-ms-agents/Brooke-b24d6163.png",
+    "name": "Brooke.acs",
+    "release": "brooke-classic-ms-agents",
+    "sha256": "982c51b3e22fa7fff67024823a61738cdc12172eb31c58845e1e46eb30026ee8",
+    "size": 2672494,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Brooke.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/brooke-classic-ms-agents/Brooke-b24d6163.acs"
+  },
   "brookman": {
     "dir": "char",
     "file": "Brookman-ae61da2c.acs",
