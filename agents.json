@@ -35901,6 +35901,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/DiabloII.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/diabloii/DiabloII-a1117bea.acs"
   },
+  "diabloii-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "DiabloII-a1117bea.acs",
+    "image": "DiabloII-a1117bea.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/diabloii-classic-ms-agents/DiabloII-a1117bea.png",
+    "name": "DiabloII.acs",
+    "release": "diabloii-classic-ms-agents",
+    "sha256": "51250767ca8164f83a30bff03f368d42d48b10e1d54f14423b9792c31f8b73cb",
+    "size": 1675977,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/DiabloII.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/diabloii-classic-ms-agents/DiabloII-a1117bea.acs"
+  },
   "diagmark": {
     "dir": "char",
     "file": "diagmark-1685c34d.acs",
@@ -112594,6 +112607,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/PLANY.ACS",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/plany/PLANY-d0087463.acs"
+  },
+  "plany-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "PLANY-d0087463.acs",
+    "image": "PLANY-d0087463.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/plany-classic-ms-agents/PLANY-d0087463.png",
+    "name": "PLANY.ACS",
+    "release": "plany-classic-ms-agents",
+    "sha256": "e4b2308355324c9a9c682f66b0eff7eac5078a783909ef9783dc9571b0c3eb60",
+    "size": 745319,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/PLANY.ACS",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/plany-classic-ms-agents/PLANY-d0087463.acs"
   },
   "play-button-v5": {
     "dir": "char",
