@@ -10304,6 +10304,19 @@
     "upstream": "https://tmafe.com/char/Ben_1.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ben-1/Ben_1-8159944a.acs"
   },
+  "ben-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Ben-b0726ae8.acs",
+    "image": "Ben-b0726ae8.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ben-classic-ms-agents/Ben-b0726ae8.png",
+    "name": "Ben.acs",
+    "release": "ben-classic-ms-agents",
+    "sha256": "2575a799f7ffc8865acdef4c81dcd3445d75d4515f596fb86de084da80d7910e",
+    "size": 2913806,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Ben.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ben-classic-ms-agents/Ben-b0726ae8.acs"
+  },
   "benard": {
     "dir": "char",
     "file": "Benard-14801832.acs",
