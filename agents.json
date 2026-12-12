@@ -8666,6 +8666,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/balloon.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/balloon/balloon-41c37ccf.acs"
   },
+  "balloon-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "balloon-41c37ccf.acs",
+    "image": "balloon-41c37ccf.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/balloon-classic-ms-agents/balloon-41c37ccf.png",
+    "name": "balloon.acs",
+    "release": "balloon-classic-ms-agents",
+    "sha256": "547ee6e0718c23662a8ab445a68ecdff01653fa3b10ca251c353c893d04e1e55",
+    "size": 361189,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/balloon.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/balloon-classic-ms-agents/balloon-41c37ccf.acs"
+  },
   "balloon-dog": {
     "dir": "char",
     "file": "balloon_dog-a6339b3b.acs",
@@ -11230,6 +11243,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/bigfoot.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/bigfoot/bigfoot-e50991ec.acs"
+  },
+  "bigfoot-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "bigfoot-e50991ec.acs",
+    "image": "bigfoot-e50991ec.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/bigfoot-classic-ms-agents/bigfoot-e50991ec.png",
+    "name": "bigfoot.acs",
+    "release": "bigfoot-classic-ms-agents",
+    "sha256": "9900eaa583a5289bebb26a7a6a7b4da13bb7896b6a1044e73dc40578492340a5",
+    "size": 3774654,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/bigfoot.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/bigfoot-classic-ms-agents/bigfoot-e50991ec.acs"
   },
   "bigfoot-the-brontosaurus": {
     "dir": "char",
@@ -18081,6 +18107,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/Bungae.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/bungae/Bungae-ccc6b328.acs"
+  },
+  "bungae-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Bungae-ccc6b328.acs",
+    "image": "Bungae-ccc6b328.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/bungae-classic-ms-agents/Bungae-ccc6b328.png",
+    "name": "Bungae.acs",
+    "release": "bungae-classic-ms-agents",
+    "sha256": "ab947b3b99fb2803f35e592fd47005fa3769b69fa4f3140fee60ac1669865a23",
+    "size": 1620372,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Bungae.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/bungae-classic-ms-agents/Bungae-ccc6b328.acs"
   },
   "bungae-voiced": {
     "dir": "char",
@@ -28585,6 +28624,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/cookie_dough.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/cookie-dough/cookie_dough-ff3feec8.acs"
+  },
+  "cookie-dough-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "cookie_dough-ff3feec8.acs",
+    "image": "cookie_dough-ff3feec8.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/cookie-dough-classic-ms-agents/cookie_dough-ff3feec8.png",
+    "name": "cookie_dough.acs",
+    "release": "cookie-dough-classic-ms-agents",
+    "sha256": "6fab0cbbd075e6bfc275c041166ff408f4a8245588cc609fb21a54c60c56d1f0",
+    "size": 930231,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/cookie_dough.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/cookie-dough-classic-ms-agents/cookie_dough-ff3feec8.acs"
   },
   "cookie-oag": {
     "dir": "char",
@@ -48924,6 +48976,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/folder.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/folder/folder-d9fb37ac.acs"
   },
+  "folder-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "folder-d9fb37ac.acs",
+    "image": "folder-d9fb37ac.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/folder-classic-ms-agents/folder-d9fb37ac.png",
+    "name": "folder.acs",
+    "release": "folder-classic-ms-agents",
+    "sha256": "3fecc3058a4766bd65e11ce037478f1afb0448490199c5272a377e5af34f22b5",
+    "size": 1016378,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/folder.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/folder-classic-ms-agents/folder-d9fb37ac.acs"
+  },
   "folder-fixed-size": {
     "dir": "char",
     "file": "folder_Fixed_Size-7550d3f7.acs",
@@ -54743,6 +54808,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/Globe.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/globe/Globe-cb3606b6.acs"
+  },
+  "globe-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Globe-cb3606b6.acs",
+    "image": "Globe-cb3606b6.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/globe-classic-ms-agents/Globe-cb3606b6.png",
+    "name": "Globe.acs",
+    "release": "globe-classic-ms-agents",
+    "sha256": "a3c7229164cff75ecca2c6521d0613b0f42ec4215e7d8bf957f964f2846e686c",
+    "size": 804275,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Globe.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/globe-classic-ms-agents/Globe-cb3606b6.acs"
   },
   "globman": {
     "dir": "char",
@@ -61568,6 +61646,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/hindenburg.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/hindenburg/hindenburg-68673262.acs"
+  },
+  "hindenburg-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "hindenburg-68673262.acs",
+    "image": "hindenburg-68673262.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/hindenburg-classic-ms-agents/hindenburg-68673262.png",
+    "name": "hindenburg.acs",
+    "release": "hindenburg-classic-ms-agents",
+    "sha256": "44d059b55d202f7aa9631a0c15e61fd1fd07d4ba70bbed9bb29ad0765fd064fc",
+    "size": 486775,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/hindenburg.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/hindenburg-classic-ms-agents/hindenburg-68673262.acs"
   },
   "hinduism": {
     "dir": "char",
@@ -71008,6 +71099,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/joystick.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/joystick/joystick-ed8a0244.acs"
   },
+  "joystick-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "joystick-ed8a0244.acs",
+    "image": "joystick-ed8a0244.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/joystick-classic-ms-agents/joystick-ed8a0244.png",
+    "name": "joystick.acs",
+    "release": "joystick-classic-ms-agents",
+    "sha256": "7915ea410d54f1ed012e0aa631fdd64061b8f966e3a1ce5498b5c7e67451eb70",
+    "size": 1659641,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/joystick.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/joystick-classic-ms-agents/joystick-ed8a0244.acs"
+  },
   "joystick-johnny": {
     "dir": "char",
     "file": "Joystick_Johnny-2bb5d5a4.acs",
@@ -75297,6 +75401,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/kinara.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/kinara/kinara-b0b68f9f.acs"
+  },
+  "kinara-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "kinara-b0b68f9f.acs",
+    "image": "kinara-b0b68f9f.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/kinara-classic-ms-agents/kinara-b0b68f9f.png",
+    "name": "kinara.acs",
+    "release": "kinara-classic-ms-agents",
+    "sha256": "a84ffb5ccfc763dfec6e8d1ef49700fcf63afd4e6a0e1bbcfbbb1fd4f379a78e",
+    "size": 1883694,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/kinara.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/kinara-classic-ms-agents/kinara-b0b68f9f.acs"
   },
   "kindergarten": {
     "dir": "char",
@@ -84999,6 +85116,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/Lovy.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/lovy/Lovy-15371aa9.acs"
+  },
+  "lovy-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Lovy-15371aa9.acs",
+    "image": "Lovy-15371aa9.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/lovy-classic-ms-agents/Lovy-15371aa9.png",
+    "name": "Lovy.acs",
+    "release": "lovy-classic-ms-agents",
+    "sha256": "316938083eca073a472410b4f4fad0aea6462ccd922d4f5522dfd9967a0c7eff",
+    "size": 429696,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Lovy.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/lovy-classic-ms-agents/Lovy-15371aa9.acs"
   },
   "lovy-fixed-size": {
     "dir": "char",
