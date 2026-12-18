@@ -81598,10 +81598,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/leo/leo-951409a7.png",
     "name": "leo.acs",
     "release": "leo",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "eb5677ee00bc008c5385de681c8f13609825e2fe44e01885f307f176e133055a",
-    "size": 12547,
-    "thumbnail": false,
+    "sha256": "ba287af15257c391c3d8dc471274a52ea099e3734baa076dcbd9d804346f093c",
+    "size": 1443561,
+    "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/leo.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/leo/leo-951409a7.acs"
   },
