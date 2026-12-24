@@ -109833,6 +109833,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/palm.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/palm/palm-9ae72c3f.acs"
   },
+  "palm-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "palm-9ae72c3f.acs",
+    "image": "palm-9ae72c3f.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/palm-classic-ms-agents/palm-9ae72c3f.png",
+    "name": "palm.acs",
+    "release": "palm-classic-ms-agents",
+    "sha256": "5deb3fee1e6e63cb86177af1842cc00a56f3a375b771fedfaddb0d8eed521202",
+    "size": 1518631,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/palm.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/palm-classic-ms-agents/palm-9ae72c3f.acs"
+  },
   "palremake": {
     "dir": "char",
     "file": "PalRemake-437ba6fc.acs",
