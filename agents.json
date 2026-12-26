@@ -216,10 +216,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1-kitten-1/1_kitten_1-fd91f2c5.png",
     "name": "1_kitten(1).acs",
     "release": "1-kitten-1",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "991c7306c3c6ed641abaa346150bde9d68188e000a4bd405dc0aec20783790d6",
-    "size": 12205,
-    "thumbnail": false,
+    "sha256": "73fc11574add742bb6593ab56876ff2528e4e64137aa8267f737d23fd4dbcca2",
+    "size": 1414758,
+    "thumbnail": true,
     "upstream": "https://tmafe.com/char/1_kitten%281%29.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1-kitten-1/1_kitten_1-fd91f2c5.acs"
   },
@@ -529,10 +528,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/18volt/18Volt-0a0916e5.png",
     "name": "18Volt.acs",
     "release": "18volt",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "30dee1b1f4dd5fc1b48fb977467c714a893cd023dccf96ff3ec5cf1ebe080e0b",
-    "size": 12106,
-    "thumbnail": false,
+    "sha256": "5c3bcbba505d532105ac51964364d6c1d4ad4b74fb5a14415732bee250f684d8",
+    "size": 2693284,
+    "thumbnail": true,
     "upstream": "https://tmafe.com/char/18Volt.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/18volt/18Volt-0a0916e5.acs"
   },
@@ -543,10 +541,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1914/1914-78798b92.png",
     "name": "1914.acs",
     "release": "1914",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "974971aa08c583b35adcbbfc0c09407ebba47da285254e41d1ba8bbb8d9ca925",
-    "size": 12129,
-    "thumbnail": false,
+    "sha256": "48cc0e6825761560a53f436e20fce101e0c3e3aa96b6f6fba72638dd141e6cda",
+    "size": 327411,
+    "thumbnail": true,
     "upstream": "https://tmafe.com/char/1914.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1914/1914-78798b92.acs"
   },
@@ -570,10 +567,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1951caddy/1951CADDY-0c4d61c0.png",
     "name": "1951CADDY.acs",
     "release": "1951caddy",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "b3236fc493ddaa8dbbb90650294baeaba7aebf76a278f92348f6853257a6419c",
-    "size": 12130,
-    "thumbnail": false,
+    "sha256": "3872d73d17030b5c7ecfabbbf08b4df1235b01a213ce96121f7dfcd58ebd09fa",
+    "size": 550917,
+    "thumbnail": true,
     "upstream": "https://tmafe.com/char/1951CADDY.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1951caddy/1951CADDY-0c4d61c0.acs"
   },
@@ -603,6 +599,19 @@
     "upstream": "https://tmafe.com/char/1951CADDY2.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1951caddy2/1951CADDY2-10cbc634.acs"
   },
+  "1978-garfield": {
+    "dir": "char",
+    "file": "1978_Garfield-2586b36e.acs",
+    "image": "1978_Garfield-2586b36e.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1978-garfield/1978_Garfield-2586b36e.png",
+    "name": "1978 Garfield.acs",
+    "release": "1978-garfield",
+    "sha256": "4a6103bd81d4a8914942f3247fcbdfc4c8cc84e751a1f92d6fba6f2cc25d18a6",
+    "size": 1025816,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/1978%20Garfield.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1978-garfield/1978_Garfield-2586b36e.acs"
+  },
   "1988-lunchtabels": {
     "dir": "char",
     "file": "1988_lunchtabels-fa01376e.acs",
@@ -623,9 +632,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1995caddy/1995Caddy-771934b4.png",
     "name": "1995Caddy.acs",
     "release": "1995caddy",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "33310bd6c631b72ffaae15532c0c4a3fe49f50367c09c34e3ac080b19cb4370b",
-    "size": 12159,
+    "render_error": "no colour table found",
+    "sha256": "ba7e1ea944118c10e6be6989509619497b3dd0c1b1906eea0dc67f650a26c005",
+    "size": 128057,
     "thumbnail": false,
     "upstream": "https://tmafe.com/char/1995Caddy.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1995caddy/1995Caddy-771934b4.acs"
@@ -1155,6 +1164,19 @@
     "thumbnail": true,
     "upstream": "https://tmafe.com/char/2416rover.ACS",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2416rover/2416rover-dbf36fec.acs"
+  },
+  "2419rover": {
+    "dir": "char",
+    "file": "2419rover-d8f4f910.acs",
+    "image": "2419rover-d8f4f910.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2419rover/2419rover-d8f4f910.png",
+    "name": "2419rover.ACS",
+    "release": "2419rover",
+    "sha256": "ee92f5824e4ae2f76c689cf53fa853abcce5f0c80a03edbc2b78c32a12d895b5",
+    "size": 1885639,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/2419rover.ACS",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2419rover/2419rover-d8f4f910.acs"
   },
   "2428rover": {
     "dir": "char",
@@ -3014,6 +3036,19 @@
     "upstream": "https://tmafe.com/char/Abkhazia.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abkhazia/Abkhazia-ee3f4e1f.acs"
   },
+  "abnormal": {
+    "dir": "char",
+    "file": "AbNormal-321bc3ee.acs",
+    "image": "AbNormal-321bc3ee.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abnormal/AbNormal-321bc3ee.png",
+    "name": "AbNormal.acs",
+    "release": "abnormal",
+    "sha256": "7aaec7ac1c6507dfe5757579ef51c4b822d7bbfadd07db003b3a2ac7045d7746",
+    "size": 695661,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/AbNormal.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abnormal/AbNormal-321bc3ee.acs"
+  },
   "abokhasem": {
     "dir": "char",
     "file": "abokhasem-6fcb1bfe.acs",
@@ -3526,6 +3561,19 @@
     "upstream": "https://tmafe.com/char/actmanii%20is%20fake.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/actmanii-is-fake/actmanii_is_fake-001257bf.acs"
   },
+  "actmaniiv1": {
+    "dir": "char",
+    "file": "ActmaniiV1-c9a4f76c.acs",
+    "image": "ActmaniiV1-c9a4f76c.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/actmaniiv1/ActmaniiV1-c9a4f76c.png",
+    "name": "ActmaniiV1.acs",
+    "release": "actmaniiv1",
+    "sha256": "227c44a9cdfa98eef161dbbd1bb8de48576b0a969cfb6b070657f2f2cc6fcfa0",
+    "size": 3251765,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/ActmaniiV1.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/actmaniiv1/ActmaniiV1-c9a4f76c.acs"
+  },
   "actor3": {
     "dir": "char",
     "file": "Actor3-85d8b0cc.acs",
@@ -3908,6 +3956,19 @@
     "upstream": "https://tmafe.com/char/Adult%20Swim.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/adult-swim/Adult_Swim-025d6605.acs"
   },
+  "advanced-stickman-look2": {
+    "dir": "char",
+    "file": "Advanced_Stickman_Look2-45512f55.acs",
+    "image": "Advanced_Stickman_Look2-45512f55.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/advanced-stickman-look2/Advanced_Stickman_Look2-45512f55.png",
+    "name": "Advanced Stickman Look2.acs",
+    "release": "advanced-stickman-look2",
+    "sha256": "bb45acd1bcbada209cbac7f55c09f0adea316e150e1e4cd07255a83ee90548a8",
+    "size": 3083272,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/Advanced%20Stickman%20Look2.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/advanced-stickman-look2/Advanced_Stickman_Look2-45512f55.acs"
+  },
   "adventure": {
     "dir": "char",
     "file": "Adventure-80dca8b1.acs",
@@ -3998,6 +4059,19 @@
     "thumbnail": true,
     "upstream": "https://tmafe.com/char/afccar.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/afccar/afccar-d2f66056.acs"
+  },
+  "afccar-1": {
+    "dir": "char",
+    "file": "afccar_1-00e8337c.acs",
+    "image": "afccar_1-00e8337c.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/afccar-1/afccar_1-00e8337c.png",
+    "name": "afccar(1).acs",
+    "release": "afccar-1",
+    "sha256": "dbebf194f3b106b120457f30fdc46c9d1c4ebeb7ca1119c8b3c181f3d14a3dd2",
+    "size": 82543,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/afccar%281%29.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/afccar-1/afccar_1-00e8337c.acs"
   },
   "affinity": {
     "dir": "char",
@@ -114792,6 +114866,19 @@
     "thumbnail": true,
     "upstream": "https://tmafemirror.org/classic-ms-agents/SparkieHi.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/sparkiehi/SparkieHi-35ef4323.acs"
+  },
+  "sparkiehi-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "SparkieHi-35ef4323.acs",
+    "image": "SparkieHi-35ef4323.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/sparkiehi-classic-ms-agents/SparkieHi-35ef4323.png",
+    "name": "SparkieHi.acs",
+    "release": "sparkiehi-classic-ms-agents",
+    "sha256": "6a8d2b26918b3eb52593a3aa0f3af09099e3ae6b0d870fd47c880a0b96479fb4",
+    "size": 17964356,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/SparkieHi.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/sparkiehi-classic-ms-agents/SparkieHi-35ef4323.acs"
   },
   "sparkle": {
     "dir": "classic-ms-agents",
