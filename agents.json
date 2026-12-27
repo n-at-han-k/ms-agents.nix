@@ -3082,10 +3082,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abrahamlincoln/AbrahamLincoln-556db094.png",
     "name": "AbrahamLincoln.acs",
     "release": "abrahamlincoln",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "1552ae14247084d32d27601dc081eae3c6035dbb0cee4ee5c68a2c72e1f4314c",
-    "size": 12029,
-    "thumbnail": false,
+    "sha256": "bfcfef1140fbf7246ed93d44ef027e12d1246c4de0e53d9e098e208546f5aa72",
+    "size": 1871131,
+    "thumbnail": true,
     "upstream": "https://tmafe.com/char/AbrahamLincoln.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abrahamlincoln/AbrahamLincoln-556db094.acs"
   },
