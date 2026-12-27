@@ -116129,6 +116129,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/TurtleHi.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/turtlehi/TurtleHi-8b5cdf55.acs"
   },
+  "turtlehi-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "TurtleHi-8b5cdf55.acs",
+    "image": "TurtleHi-8b5cdf55.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/turtlehi-classic-ms-agents/TurtleHi-8b5cdf55.png",
+    "name": "TurtleHi.acs",
+    "release": "turtlehi-classic-ms-agents",
+    "sha256": "98fe758fc242f74cdaffaba8899f76d6191ec15ef1d16b650a77fa5ccbb73732",
+    "size": 36613554,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/TurtleHi.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/turtlehi-classic-ms-agents/TurtleHi-8b5cdf55.acs"
+  },
   "tutor-classic-ms-agents": {
     "dir": "classic-ms-agents",
     "file": "TUTOR-f72a480e.acs",
