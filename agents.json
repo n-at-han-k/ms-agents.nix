@@ -7835,6 +7835,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/audie.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/audie/audie-7242327d.acs"
   },
+  "audie-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "audie-7242327d.acs",
+    "image": "audie-7242327d.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/audie-classic-ms-agents/audie-7242327d.png",
+    "name": "audie.acs",
+    "release": "audie-classic-ms-agents",
+    "sha256": "7fbc228f8bf78a33a618d56bcbbb1709b6e87cc9464f763cd34132fbe8a18bf0",
+    "size": 1282165,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/audie.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/audie-classic-ms-agents/audie-7242327d.acs"
+  },
   "auerlia-retke": {
     "dir": "char",
     "file": "auerlia_retke-d2e730a3.acs",
