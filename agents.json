@@ -64615,6 +64615,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/Ike.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ike/Ike-938cdd3b.acs"
   },
+  "ike-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Ike-938cdd3b.acs",
+    "image": "Ike-938cdd3b.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ike-classic-ms-agents/Ike-938cdd3b.png",
+    "name": "Ike.acs",
+    "release": "ike-classic-ms-agents",
+    "sha256": "7118995f26247f57deb277e0826fef75a0a877440ff4ad7114d1c96e3aec38a5",
+    "size": 2516771,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Ike.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ike-classic-ms-agents/Ike-938cdd3b.acs"
+  },
   "ilana": {
     "dir": "char",
     "file": "Ilana-b926e0e3.acs",
