@@ -112254,6 +112254,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/PepeBrit.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/pepebrit/PepeBrit-086c6453.acs"
   },
+  "pepebrit-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "PepeBrit-086c6453.acs",
+    "image": "PepeBrit-086c6453.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/pepebrit-classic-ms-agents/PepeBrit-086c6453.png",
+    "name": "PepeBrit.acs",
+    "release": "pepebrit-classic-ms-agents",
+    "sha256": "b71d11e19c4e5bd51acd2a3de8e15114fb21168121c8fbdefee855196df3b173",
+    "size": 385845,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/PepeBrit.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/pepebrit-classic-ms-agents/PepeBrit-086c6453.acs"
+  },
   "pepper": {
     "dir": "char",
     "file": "Pepper-4e806351.acs",
