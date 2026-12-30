@@ -2525,6 +2525,19 @@
     "upstream": "https://tmafe.com/char/a09.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/a09/a09-8d35033a.acs"
   },
+  "a1": {
+    "dir": "char",
+    "file": "A1-0405168c.acs",
+    "image": "A1-0405168c.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/a1/A1-0405168c.png",
+    "name": "A1.acs",
+    "release": "a1",
+    "sha256": "db78ba87a298009ab195210d0c5690df0bafc0aab123cabef93276f1156041d8",
+    "size": 3473644,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/A1.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/a1/A1-0405168c.acs"
+  },
   "a2z-philippines": {
     "dir": "char",
     "file": "A2Z_Philippines-4ff3a1d2.acs",
