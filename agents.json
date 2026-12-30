@@ -56315,6 +56315,19 @@
     "upstream": "https://tmafemirror.org/classic-ms-agents/Gorge.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/gorge/Gorge-14822fc1.acs"
   },
+  "gorge-classic-ms-agents": {
+    "dir": "classic-ms-agents",
+    "file": "Gorge-14822fc1.acs",
+    "image": "Gorge-14822fc1.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/gorge-classic-ms-agents/Gorge-14822fc1.png",
+    "name": "Gorge.acs",
+    "release": "gorge-classic-ms-agents",
+    "sha256": "7e0d41f6da57b2f07c58f7dd566b1eca9727046afae809bdb98cbf3b51b2de2a",
+    "size": 2002035,
+    "thumbnail": true,
+    "upstream": "https://tmafemirror.org/classic-ms-agents/Gorge.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/gorge-classic-ms-agents/Gorge-14822fc1.acs"
+  },
   "gorgious-klatoo": {
     "dir": "char",
     "file": "Gorgious_Klatoo-52b52b1c.acs",
