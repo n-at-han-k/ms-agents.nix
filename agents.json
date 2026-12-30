@@ -3857,10 +3857,9 @@
     "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/adobe-flash-logo/Adobe_Flash_Logo-a8a2941d.png",
     "name": "Adobe Flash Logo.acs",
     "release": "adobe-flash-logo",
-    "render_error": "bad signature 0x4f44213c",
-    "sha256": "c14f8ec9dee350d9a66257e3b9ba78184e17cded648abb9e7edde57e3c9e30d2",
-    "size": 12169,
-    "thumbnail": false,
+    "sha256": "47ac057d4e1085e44d7b1867fdf02581b99249e62db32610378af6218b17936b",
+    "size": 2180562,
+    "thumbnail": true,
     "upstream": "https://tmafe.com/char/Adobe%20Flash%20Logo.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/adobe-flash-logo/Adobe_Flash_Logo-a8a2941d.acs"
   },
