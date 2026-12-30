@@ -599,6 +599,20 @@
     "upstream": "https://tmafe.com/char/1951CADDY2.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1951caddy2/1951CADDY2-10cbc634.acs"
   },
+  "1951car": {
+    "dir": "char",
+    "file": "1951Car-360dbc7f.acs",
+    "image": "1951Car-360dbc7f.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1951car/1951Car-360dbc7f.png",
+    "name": "1951Car.acs",
+    "release": "1951car",
+    "render_error": "no colour table found",
+    "sha256": "a7e3f34d500a0a81a0fc76d3c334584596ec41ae1310ed27facce107c859c003",
+    "size": 444242,
+    "thumbnail": false,
+    "upstream": "https://tmafe.com/char/1951Car.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/1951car/1951Car-360dbc7f.acs"
+  },
   "1978-garfield": {
     "dir": "char",
     "file": "1978_Garfield-2586b36e.acs",
@@ -2759,6 +2773,19 @@
     "thumbnail": true,
     "upstream": "https://tmafe.com/char/Aasooboo.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/aasooboo/Aasooboo-b7f0b22e.acs"
+  },
+  "ab75": {
+    "dir": "char",
+    "file": "AB75-38e57942.acs",
+    "image": "AB75-38e57942.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ab75/AB75-38e57942.png",
+    "name": "AB75.acs",
+    "release": "ab75",
+    "sha256": "b046fe0da577bf2dc90996978a2d0dd138f3b1e6e988726f76f1588538dc3a62",
+    "size": 2836474,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/AB75.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/ab75/AB75-38e57942.acs"
   },
   "abby": {
     "dir": "char",
