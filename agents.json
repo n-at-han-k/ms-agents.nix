@@ -1101,6 +1101,19 @@
     "upstream": "https://tmafe.com/char/2026Squarly.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2026squarly/2026Squarly-30b7a8c3.acs"
   },
+  "2027-is-coming": {
+    "dir": "char",
+    "file": "2027_is_coming-0472c50f.acs",
+    "image": "2027_is_coming-0472c50f.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2027-is-coming/2027_is_coming-0472c50f.png",
+    "name": "2027 is coming!.acs",
+    "release": "2027-is-coming",
+    "sha256": "6347ae2201952c91081f93b193731fa6419239e58cf19de8d00da3c9b8e423c9",
+    "size": 4062,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/2027%20is%20coming%21.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2027-is-coming/2027_is_coming-0472c50f.acs"
+  },
   "20th-television": {
     "dir": "char",
     "file": "20th_Television-16fb53b0.acs",
