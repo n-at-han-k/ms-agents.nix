@@ -1114,6 +1114,19 @@
     "upstream": "https://tmafe.com/char/2027%20is%20coming%21.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2027-is-coming/2027_is_coming-0472c50f.acs"
   },
+  "2027-start": {
+    "dir": "char",
+    "file": "2027_START-8bd4c846.acs",
+    "image": "2027_START-8bd4c846.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2027-start/2027_START-8bd4c846.png",
+    "name": "2027 (START).acs",
+    "release": "2027-start",
+    "sha256": "035d9e54db71c5ff590eef118baf45eac39e6009a5a3ddd25f5161cba1bbbee3",
+    "size": 1557863,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/2027%20%28START%29.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/2027-start/2027_START-8bd4c846.acs"
+  },
   "20th-television": {
     "dir": "char",
     "file": "20th_Television-16fb53b0.acs",
@@ -1716,16 +1729,29 @@
   },
   "4-prong-stary": {
     "dir": "char",
-    "file": "4_Prong_Stary-28066ee1.acs",
-    "image": "4_Prong_Stary-28066ee1.png",
-    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/4-prong-stary/4_Prong_Stary-28066ee1.png",
-    "name": "4_Prong_Stary.acs",
+    "file": "4_Prong_Stary-2d7df541.acs",
+    "image": "4_Prong_Stary-2d7df541.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/4-prong-stary/4_Prong_Stary-2d7df541.png",
+    "name": "4 Prong Stary.acs",
     "release": "4-prong-stary",
     "sha256": "adf0d4303d252108bc7c83c723c8c2607ec8f1b034111505525efb54ded722a4",
     "size": 533984,
     "thumbnail": true,
+    "upstream": "https://tmafe.com/char/4%20Prong%20Stary.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/4-prong-stary/4_Prong_Stary-2d7df541.acs"
+  },
+  "4-prong-stary-char": {
+    "dir": "char",
+    "file": "4_Prong_Stary-28066ee1.acs",
+    "image": "4_Prong_Stary-28066ee1.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/4-prong-stary-char/4_Prong_Stary-28066ee1.png",
+    "name": "4_Prong_Stary.acs",
+    "release": "4-prong-stary-char",
+    "sha256": "adf0d4303d252108bc7c83c723c8c2607ec8f1b034111505525efb54ded722a4",
+    "size": 533984,
+    "thumbnail": true,
     "upstream": "https://tmafe.com/char/4_Prong_Stary.acs",
-    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/4-prong-stary/4_Prong_Stary-28066ee1.acs"
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/4-prong-stary-char/4_Prong_Stary-28066ee1.acs"
   },
   "4-tvds-v1-v4-v11-v44": {
     "dir": "char",
@@ -2117,6 +2143,19 @@
     "thumbnail": true,
     "upstream": "https://tmafe.com/char/8%20Ball.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/8-ball/8_Ball-289ee31a.acs"
+  },
+  "8-ball-1": {
+    "dir": "char",
+    "file": "8_Ball_1-7201b542.acs",
+    "image": "8_Ball_1-7201b542.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/8-ball-1/8_Ball_1-7201b542.png",
+    "name": "8 Ball(1).acs",
+    "release": "8-ball-1",
+    "sha256": "39755fe5f0dba4ec9b2e1fe9654585393c3071bdbab35e0c0fb2a9e412f1cb10",
+    "size": 33053,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/8%20Ball%281%29.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/8-ball-1/8_Ball_1-7201b542.acs"
   },
   "800-588-2300": {
     "dir": "char",
