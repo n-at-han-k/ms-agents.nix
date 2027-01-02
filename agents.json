@@ -1492,6 +1492,19 @@
     "upstream": "https://tmafe.com/char/3D%20Mickey%20Mouse%20V3%281%29.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/3d-mickey-mouse-v3-1/3D_Mickey_Mouse_V3_1-b6030fc3.acs"
   },
+  "3d-movie-maker": {
+    "dir": "char",
+    "file": "3D_Movie_Maker-b291b662.acs",
+    "image": "3D_Movie_Maker-b291b662.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/3d-movie-maker/3D_Movie_Maker-b291b662.png",
+    "name": "3D Movie Maker.acs",
+    "release": "3d-movie-maker",
+    "sha256": "55e04bbfb721c7a7a2f40e16060705dd8a63160736e13fb30ecba18dc7f25728",
+    "size": 2020527,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/3D%20Movie%20Maker.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/3d-movie-maker/3D_Movie_Maker-b291b662.acs"
+  },
   "3d-sponge": {
     "dir": "char",
     "file": "3d_Sponge-4c52410d.acs",
@@ -2880,6 +2893,19 @@
     "thumbnail": true,
     "upstream": "https://tmafe.com/char/ABC.acs",
     "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abc/ABC-f74892da.acs"
+  },
+  "abc-1": {
+    "dir": "char",
+    "file": "ABC_1-607f49eb.acs",
+    "image": "ABC_1-607f49eb.png",
+    "image_url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abc-1/ABC_1-607f49eb.png",
+    "name": "ABC(1).acs",
+    "release": "abc-1",
+    "sha256": "1ebcb765fa2c96cdb65687098af7c48e27ee7fb0f2dba39ef23f0d47396c3165",
+    "size": 2919942,
+    "thumbnail": true,
+    "upstream": "https://tmafe.com/char/ABC%281%29.acs",
+    "url": "https://github.com/n-at-han-k/ms-agents.nix/releases/download/abc-1/ABC_1-607f49eb.acs"
   },
   "abc-1972": {
     "dir": "char",
